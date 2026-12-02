@@ -221,3 +221,6 @@ cython_debug/
 
 # Local robot observations used for GISTdata policy inference.
 /inputs/GISTdata/
+
+# Claude Code notes (any directory)
+CLAUDE.md
